@@ -1,0 +1,10 @@
+.env
+*.exe
+__pycache__/
+*.pyc
+.flake8
+venv
+.venv
+*.json
+/board.png
+.pytest_cache/

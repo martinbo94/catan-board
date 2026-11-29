@@ -1,0 +1,17 @@
+.env
+*.exe
+*.json
+*.txt
+!requirements.txt
+!requirements-bot.txt
+.git
+.gitignore
+__pycache__
+*.pyc
+README.md
+deploy.sh
+.env.example
+tests
+docs
+.github
+generate_board.py
